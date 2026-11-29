@@ -75,7 +75,7 @@
     </div>
     <p class="section-lead">Contributed to a shared enterprise HR platform spanning employee records, attendance, training workflows, and workload analytics. Client details are intentionally omitted under NDA.</p>
     <div class="experience-grid">
-      @for (project of projects; track project.slug; let i = $index) {
+      @for (project of projects; track project.title; let i = $index) {
         <article class="experience-card">
           <div class="experience-top"><span class="experience-index">0{{ i + 2 }}</span><span class="badge badge-muted">Under NDA</span></div>
           <h3>{{ project.title }}</h3>
