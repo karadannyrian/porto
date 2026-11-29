@@ -1,90 +1,18 @@
-.layout {
-  min-height: 100vh;
-  background: var(--bg, #f5f7fa);
-}
-
-.app-header {
-  background: #fff;
-  padding: 0;
-  height: 64px;
-  line-height: 64px;
-  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-.header-container {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-weight: 700;
-  font-size: 1.15rem;
-  color: var(--ink, #1f1f1f);
-  text-decoration: none;
-  letter-spacing: -0.02em;
-}
-
-.header-menu {
-  border-bottom: none;
-  line-height: 62px;
-}
-
-.app-content {
-  padding: 24px 0 48px;
-}
-
-.content-wrapper {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-.app-footer {
-  text-align: center;
-  background: transparent;
-  color: #8c8c8c;
-  font-size: 0.9rem;
-  padding: 24px 24px 48px;
-  border-top: 1px solid var(--line, #e8e8e8);
-}
-
-@media (max-width: 680px) {
-  .header-container {
-    flex-direction: column;
-    height: auto;
-    padding: 8px 12px;
-    gap: 0;
-  }
-
-  .logo {
-    font-size: 1.05rem;
-    line-height: 28px;
-  }
-
-  .app-header {
-    height: auto;
-    line-height: normal;
-  }
-
-  .header-menu {
-    line-height: 32px;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-
-    ::ng-deep .ant-menu-item {
-      padding: 0 6px;
-      font-size: 0.85rem;
-      line-height: 32px;
-      height: 32px;
-    }
-  }
+.app-shell { min-height:100vh; }
+.app-header { position:sticky; top:0; z-index:1000; border-bottom:1px solid rgba(223,227,235,.88); background:rgba(255,255,255,.88); backdrop-filter:blur(16px); }
+.header-container { width:min(1120px,calc(100% - 48px)); min-height:72px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+.logo { display:inline-flex; align-items:center; gap:10px; color:var(--foreground); font-weight:750; letter-spacing:-.035em; white-space:nowrap; }
+.logo-mark { display:grid; place-items:center; width:32px; height:32px; border-radius:9px; background:var(--primary); color:#fff; font-family:var(--display); font-size:1.1rem; }
+.header-menu { display:flex; align-items:center; gap:5px; }
+.header-menu a { padding:9px 11px; border-radius:7px; color:var(--muted-foreground); font-size:.86rem; font-weight:600; transition:color .18s ease,background .18s ease; }
+.header-menu a:hover { background:var(--muted); color:var(--foreground); }
+.app-content { padding:0 0 40px; }
+.content-wrapper { width:min(1000px,calc(100% - 48px)); margin:0 auto; }
+.app-footer { display:flex; justify-content:space-between; gap:16px; width:min(1000px,calc(100% - 48px)); margin:0 auto; padding:24px 0 36px; border-top:1px solid var(--border); color:var(--muted-foreground); font-size:.82rem; }
+@media(max-width:680px) {
+.header-container { width:calc(100% - 28px); min-height:0; padding:13px 0 10px; flex-direction:column; align-items:flex-start; gap:10px; }
+.header-menu { width:100%; gap:2px; overflow-x:auto; padding-bottom:2px; }
+.header-menu a { padding:8px 9px; font-size:.8rem; white-space:nowrap; }
+.content-wrapper,.app-footer { width:calc(100% - 36px); }
+.app-footer { flex-direction:column; gap:6px; }
 }

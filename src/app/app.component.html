@@ -1,22 +1,21 @@
-<nz-layout class="layout">
-  <nz-header class="app-header">
+<div class="app-shell">
+  <header class="app-header">
     <div class="header-container">
-      <a class="logo" routerLink="/">Raka Riandanny</a>
-      <ul nz-menu nzTheme="light" nzMode="horizontal" class="header-menu">
-        <li nz-menu-item><a routerLink="/" fragment="projects">Projects</a></li>
-        <li nz-menu-item><a routerLink="/" fragment="architecture">Architecture</a></li>
-        <li nz-menu-item><a routerLink="/" fragment="stack">Stack</a></li>
-        <li nz-menu-item><a routerLink="/" fragment="about">About</a></li>
-        <li nz-menu-item><a routerLink="/" fragment="contact">Contact</a></li>
-      </ul>
+      <a class="logo" routerLink="/" aria-label="Raka Riandanny home">
+        <span class="logo-mark">R</span><span>Raka Riandanny</span>
+      </a>
+      <nav class="header-menu" aria-label="Main navigation">
+        <a routerLink="/" fragment="projects">Projects</a>
+        <a routerLink="/" fragment="architecture">Architecture</a>
+        <a routerLink="/" fragment="stack">Stack</a>
+        <a routerLink="/" fragment="about">About</a>
+        <a routerLink="/" fragment="contact">Contact</a>
+      </nav>
     </div>
-  </nz-header>
-  <nz-content class="app-content">
-    <div class="content-wrapper">
-      <router-outlet />
-    </div>
-  </nz-content>
-  <nz-footer class="app-footer">
-    © {{ year }} Raka Riandanny. Client work is shown without confidential details.
-  </nz-footer>
-</nz-layout>
+  </header>
+  <main class="app-content"><div class="content-wrapper"><router-outlet /></div></main>
+  <footer class="app-footer">
+    <span>© {{ year }} Raka Riandanny</span>
+    <span>Client work is shown without confidential details.</span>
+  </footer>
+</div>
