@@ -1,10 +1,7 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 
 type Project = {
   title: string;
-  slug: string;
-  nda: boolean;
   scope: string;
   focus: string;
   tags: string[];
@@ -18,7 +15,6 @@ type Project = {
 @Component({
   selector: 'app-freelance',
   standalone: true,
-  imports: [RouterLink],
   templateUrl: './freelance.component.html',
   styleUrl: './freelance.component.scss',
 })
@@ -58,8 +54,6 @@ export class FreelanceComponent {
   readonly projects: Project[] = [
     {
       title: 'Enterprise HR Platform — Employee Management',
-      slug: 'employee-management',
-      nda: true,
       scope: 'Core employee records, organizational hierarchy, and role-based access across four interconnected web apps.',
       focus: 'Domain modeling · RBAC · Org hierarchy',
       tags: ['TypeScript', 'Angular', 'RBAC', 'RxJS', 'REST API'],
@@ -82,8 +76,6 @@ export class FreelanceComponent {
     },
     {
       title: 'Enterprise HR Platform — Attendance Management',
-      slug: 'attendance-management',
-      nda: true,
       scope: 'Real-time attendance tracking, reactive data streams, and reporting dashboards.',
       focus: 'Reactive state · Real-time tracking · Reporting',
       tags: ['TypeScript', 'RxJS', 'Angular', 'Charts', 'Performance'],
@@ -106,8 +98,6 @@ export class FreelanceComponent {
     },
     {
       title: 'Enterprise HR Platform — Training Management',
-      slug: 'training-management',
-      nda: true,
       scope: 'Multi-step training approval workflows with type-safe state machines.',
       focus: 'Workflow state machines · Forms · TypeScript',
       tags: ['TypeScript', 'Angular', 'State Machines', 'Forms', 'UI Library'],
@@ -130,8 +120,6 @@ export class FreelanceComponent {
     },
     {
       title: 'Enterprise HR Platform — Workload Management',
-      slug: 'workload-management',
-      nda: true,
       scope: 'Team workload visualization, capacity calculations, and lazy-loaded analytics.',
       focus: 'Data visualization · Capacity modeling · Bundle optimization',
       tags: ['TypeScript', 'Data Visualization', 'Angular', 'Lazy Loading', 'Charts'],
@@ -180,6 +168,6 @@ export class FreelanceComponent {
   readonly stack = [
     { title: 'Frontend & UI', items: ['Next.js (App Router) & React', 'Angular', 'Strict TypeScript', 'Tailwind CSS & shadcn/ui', 'SCSS & Angular Material', 'dnd-kit'] },
     { title: 'Backend, state & data', items: ['Server Actions & REST APIs', 'Prisma & PostgreSQL (Neon)', 'Better Auth & RBAC', 'Zod validation', 'RxJS & NgRx'] },
-    { title: 'Tooling & delivery', items: ['Git & GitHub', 'Vercel & Cloudflare Workers', 'pnpm & Webpack', 'RBAC / IDOR testing', 'Jasmine & Karma'] },
+    { title: 'Tooling & delivery', items: ['Git & GitHub', 'Vercel', 'pnpm & Webpack', 'RBAC / IDOR testing', 'Jasmine & Karma'] },
   ];
 }
