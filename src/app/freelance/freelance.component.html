@@ -8,7 +8,7 @@
       <p class="value">{{ profile.valueProp }}</p>
       <div class="actions">
         <a class="button button-primary button-lg" [href]="'mailto:' + profile.email">Discuss a project <span aria-hidden="true">↗</span></a>
-        <a class="button button-outline button-lg" [href]="profile.cvUrl" target="_blank" rel="noopener noreferrer">View CV <span aria-hidden="true">↓</span></a>
+        <a class="button button-outline button-lg" [href]="profile.cvUrl" download="Raka-Riandanny-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
       </div>
       <div class="social-links">
         @for (link of profile.links; track link.label) {
@@ -131,7 +131,7 @@
     <div><p class="section-kicker">Have a product to move forward?</p><h2 id="contact-title">Let's make the<br>hard parts work.</h2><p>Tell me what you're building, where things feel brittle, and what a good outcome looks like.</p></div>
     <div class="closing-actions">
       <a class="button button-primary button-lg" [href]="'mailto:' + profile.email">Start a conversation ↗</a>
-      <a class="text-link" [href]="profile.cvUrl" target="_blank" rel="noopener noreferrer">View résumé ↓</a>
+      <a class="text-link" [href]="profile.cvUrl" download="Raka-Riandanny-CV.pdf">Download résumé ↓</a>
     </div>
   </section>
 </main>
