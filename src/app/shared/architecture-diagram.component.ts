@@ -41,17 +41,17 @@ import { Component } from '@angular/core';
   styles: [`
     figure { margin: 0; }
     svg { width: 100%; height: auto; display: block; }
-    .box { fill: #fff; stroke: var(--ink); stroke-width: 1.5; }
+    .box { fill: var(--card); stroke: var(--ink); stroke-width: 1.5; }
     .feat { fill: var(--bg); }
     .shared { fill: var(--blue); stroke: var(--blue); }
-    .api { fill: var(--ink); }
+    .api { fill: var(--card); }
     .arrow { stroke: var(--ink); stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; }
     .lbl { font: 600 15px 'Arial', system-ui, sans-serif; fill: var(--ink); }
-    .sub { font: 400 12.5px 'Arial', system-ui, sans-serif; fill: #5b6172; }
-    .cap { font: 500 12.5px 'Arial', system-ui, sans-serif; fill: #5b6172; }
-    .on-blue { fill: #fff; }
-    .api-t { fill: #fff; }
-    figcaption { margin-top: 10px; font-size: .9rem; color: #5b6172; }
+    .sub { font: 400 12.5px 'Arial', system-ui, sans-serif; fill: var(--muted-foreground); }
+    .cap { font: 500 12.5px 'Arial', system-ui, sans-serif; fill: var(--muted-foreground); }
+    .on-blue { fill: var(--primary-foreground); }
+    .api-t { fill: var(--ink); }
+    figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted-foreground); }
   `],
 })
 export class ArchitectureDiagramComponent {
