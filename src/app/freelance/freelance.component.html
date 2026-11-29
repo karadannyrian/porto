@@ -37,7 +37,7 @@
     <div><strong>Scalable</strong><span>Component systems</span></div>
   </section>
 
-  <section class="page-section featured-section" aria-labelledby="featured-title">
+  <section id="projects" class="page-section featured-section" aria-labelledby="featured-title">
     <div class="section-heading">
       <div><p class="section-kicker">Featured build · Open source</p><h2 id="featured-title">Proof in the product.</h2></div>
       <a class="section-link" [href]="featuredProject.repo" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
@@ -97,7 +97,7 @@
     </div>
   </section>
 
-  <section class="page-section architecture-section" aria-labelledby="architecture-title">
+  <section id="architecture" class="page-section architecture-section" aria-labelledby="architecture-title">
     <div class="section-heading">
       <div><p class="section-kicker">How I approach the work</p><h2 id="architecture-title">Architecture with intent.</h2></div>
       <p class="section-aside">Principles, not buzzwords</p>
@@ -109,7 +109,7 @@
     </div>
   </section>
 
-  <section class="page-section stack-section" aria-labelledby="stack-title">
+  <section id="stack" class="page-section stack-section" aria-labelledby="stack-title">
     <div class="section-heading"><div><p class="section-kicker">Tools I reach for</p><h2 id="stack-title">The working toolkit.</h2></div></div>
     <div class="stack-grid">
       @for (group of stack; track group.title) {
@@ -118,7 +118,7 @@
     </div>
   </section>
 
-  <section class="page-section about-section" aria-labelledby="about-title">
+  <section id="about" class="page-section about-section" aria-labelledby="about-title">
     <div class="about-copy"><p class="section-kicker">A bit about how I work</p><h2 id="about-title">Clear systems.<br>Clear communication.</h2><p>{{ profile.bio }}</p></div>
     <dl class="profile-facts">
       <div><dt>Working model</dt><dd>{{ profile.workMode }}</dd></div>
@@ -127,7 +127,7 @@
     </dl>
   </section>
 
-  <section class="closing-cta" aria-labelledby="contact-title">
+  <section id="contact" class="closing-cta" aria-labelledby="contact-title">
     <div><p class="section-kicker">Have a product to move forward?</p><h2 id="contact-title">Let's make the<br>hard parts work.</h2><p>Tell me what you're building, where things feel brittle, and what a good outcome looks like.</p></div>
     <div class="closing-actions">
       <a class="button button-primary button-lg" [href]="'mailto:' + profile.email">Start a conversation ↗</a>
