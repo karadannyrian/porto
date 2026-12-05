@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 type Project = {
   title: string;
@@ -15,6 +16,7 @@ type Project = {
 @Component({
   selector: 'app-freelance',
   standalone: true,
+  imports: [RouterLink],
   templateUrl: './freelance.component.html',
   styleUrl: './freelance.component.scss',
 })

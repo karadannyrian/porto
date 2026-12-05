@@ -53,7 +53,7 @@
         <div class="visual-caption"><span>Tenant-scoped by default</span><span>RBAC · AUDIT LOGS · OPTIMISTIC UI</span></div>
       </div>
       <div class="featured-copy">
-        <div class="project-overline"><span class="badge badge-muted">Independent project</span><span class="project-number">01 / 05</span></div>
+        <div class="project-overline"><span class="badge badge-muted">Independent project</span><span class="project-number">01 / 06</span></div>
         <h3>{{ featuredProject.title }} <span>— {{ featuredProject.subtitle }}</span></h3>
         <p>{{ featuredProject.description }}</p>
         <ul class="highlight-list">
@@ -68,6 +68,26 @@
     </article>
   </section>
 
+  <section class="page-section" aria-labelledby="journal-tracker-title">
+    <div class="section-heading">
+      <div><p class="section-kicker">Independent project</p><h2 id="journal-tracker-title">Journal Tracker</h2></div>
+    </div>
+    <article class="experience-card">
+      <p class="scope">A bilingual publication tracker and academic promotion planner for Indonesian lecturers and researchers.</p>
+      <p class="focus">Excel import preview · Publication analytics · What-if planning</p>
+      <div class="tags-container">
+        <span class="badge badge-outline">Next.js</span>
+        <span class="badge badge-outline">TypeScript</span>
+        <span class="badge badge-outline">Prisma</span>
+        <span class="badge badge-outline">PostgreSQL</span>
+      </div>
+      <div class="project-actions">
+        <a class="button button-primary" href="https://journal-tracker-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Open live demo <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" routerLink="/projects/journal-tracker">Read the Journal Tracker case study <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </section>
+
   <section class="page-section" aria-labelledby="enterprise-title">
     <div class="section-heading">
       <div><p class="section-kicker">Enterprise experience</p><h2 id="enterprise-title">Built for the messy middle.</h2></div>
@@ -77,7 +97,7 @@
     <div class="experience-grid">
       @for (project of projects; track project.title; let i = $index) {
         <article class="experience-card">
-          <div class="experience-top"><span class="experience-index">0{{ i + 2 }}</span><span class="badge badge-muted">Under NDA</span></div>
+          <div class="experience-top"><span class="experience-index">0{{ i + 3 }}</span><span class="badge badge-muted">Under NDA</span></div>
           <h3>{{ project.title }}</h3>
           <p class="scope">{{ project.scope }}</p>
           <p class="focus">{{ project.focus }}</p>

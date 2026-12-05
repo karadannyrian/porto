@@ -2,14 +2,17 @@
 @if (project(); as p) {
 <article class="case-study">
   <header class="case-header">
-    <span class="badge badge-muted">Under NDA</span><h1>{{ p.title }}</h1><p class="scope">{{ p.scope }}</p>
+    <span class="badge badge-muted">{{ p.nda ? 'Under NDA' : 'Independent project' }}</span><h1>{{ p.title }}</h1><p class="scope">{{ p.scope }}</p>
     <div class="tags-container">@for (tag of p.tags; track tag) { <span class="badge badge-outline">{{ tag }}</span> }</div>
   </header>
   <section class="case-section"><p class="section-kicker">01 / Context</p><h2>Context</h2><p>{{ p.context }}</p></section>
   <section class="case-section"><p class="section-kicker">02 / Challenge</p><h2>The challenge</h2><p>{{ p.challenge }}</p></section>
-  <section class="case-section"><p class="section-kicker">03 / Solution</p><h2>The solution</h2><ul>@for (s of p.solution; track s) { <li>{{ s }}</li> }</ul><app-architecture-diagram/></section>
+  <section class="case-section"><p class="section-kicker">03 / Solution</p><h2>The solution</h2><ul>@for (s of p.solution; track s) { <li>{{ s }}</li> }</ul>@if (p.nda) { <app-architecture-diagram/> }</section>
   <section class="case-section"><p class="section-kicker">04 / Contribution</p><h2>My role and contributions</h2><ul>@for (r of p.role; track r) { <li>{{ r }}</li> }</ul></section>
   <section class="case-section"><p class="section-kicker">05 / Outcome</p><h2>Outcome</h2><ul>@for (o of p.outcome; track o) { <li>{{ o }}</li> }</ul></section>
+  @if (p.lessons.length) {
+    <section class="case-section"><p class="section-kicker">06 / Lessons</p><h2>What I learned</h2><ul>@for (lesson of p.lessons; track lesson) { <li>{{ lesson }}</li> }</ul></section>
+  }
   <div class="case-cta"><div><p class="section-kicker">Have a similar challenge?</p><h2>Let's build something useful.</h2></div><a class="button button-primary" routerLink="/" fragment="contact">Start a conversation <span aria-hidden="true">↗</span></a></div>
 </article>
 } @else if (project() === null) {

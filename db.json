@@ -154,6 +154,40 @@
         "Made team over-allocation immediately visible without cluttering manager views."
       ],
       "lessons": []
+    },
+    {
+      "id": 5,
+      "slug": "journal-tracker",
+      "title": "Journal Tracker",
+      "nda": false,
+      "scope": "A bilingual publication tracker and academic promotion planner for Indonesian lecturers and researchers.",
+      "focus": "Excel imports · Versioned rules · What-if planning",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "next-intl",
+        "ExcelJS"
+      ],
+      "thumb": "grid",
+      "context": "Publication records often live in annual workbooks, while promotion planning calls for a different view of the same papers. Journal Tracker brings the two together in Bahasa Indonesia and English.",
+      "challenge": "The same paper can appear in multiple workbook years, and a published row may still be missing a publication date or a confirmed author role. The app needs to show what is known without making incomplete records look eligible.",
+      "solution": [
+        "Built an Excel import preview that flags validation issues, keeps the newest worksheet row for duplicate titles across annual snapshots, and saves only after confirmation.",
+        "Kept source sheet year separate from publication date and required users to confirm which imported author represents them.",
+        "Used versioned rule files and a shared evaluator for the progress dashboard and what-if scenarios. Hypothetical papers stay out of the actual publication record.",
+        "Built an editable spreadsheet-style view for desktop, a card view for phones, and bilingual guidance alongside both."
+      ],
+      "role": [
+        "Designed the publication data model and implemented the import, tracking, dashboard, and promotion-planning workflows."
+      ],
+      "outcome": [
+        "Researchers can review publication status, compare hypothetical scenarios, and see which missing details limit an estimate. The rule data remains unverified; the planner does not provide an official promotion assessment."
+      ],
+      "lessons": [
+        "A workbook’s year tells you where a row came from, not when the paper was published. Missing evidence should stay visible rather than silently counting as eligible."
+      ]
     }
   ],
   "architecture": [
